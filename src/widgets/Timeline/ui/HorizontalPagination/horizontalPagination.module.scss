@@ -1,0 +1,16 @@
+@use "@styles/variables" as *;
+
+.horizontal-pagination {
+  display: flex;
+  gap: 10px;
+
+  &_btn {
+    background-color: $color-default;
+    opacity: 0.4;
+    transition: opacity 0.3s ease;
+  }
+}
+
+.button_active {
+  opacity: 1;
+}

@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext", "es2019"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": false,
+    "jsx": "react-jsx",
+    "types": ["react", "react-dom"],
+    "baseUrl": ".",
+    "paths": {                             
+      "@shared-ui/*": ["src/shared/ui/*"],
+      "@widgets/*": ["src/widgets/*"],
+      "@types": ["src/shared/types.ts"],
+      "@images/*": ["src/assets/images/*"],
+      "@context/*": ["src/context/*"],
+    },
+  },
+  "include": ["src/**/*"],
+  "exclude": [
+    "node_modules",                       
+    "**/*.js"                               
+  ]
+}

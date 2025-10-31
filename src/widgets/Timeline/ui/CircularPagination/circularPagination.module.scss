@@ -1,0 +1,36 @@
+@use "@styles/variables" as *;
+@use "@styles/mixins";
+
+.pagination {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba($color-default, 0.2);
+
+  &_dot {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    user-select: none;
+  }
+}
+
+.button_content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6px;
+  height: 6px;
+  background-color: $color-default;
+  border: 1px solid $color-default;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.category_label {
+  position: absolute;
+  left: calc(100% + 20px);
+  opacity: 0;
+}

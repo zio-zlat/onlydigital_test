@@ -1,0 +1,40 @@
+@use "@styles/variables" as *;
+@use "@styles/mixins";
+
+.nav-bar {
+  @include mixins.flex;
+  gap: 20px;
+}
+
+.nav-buttons {
+  @include mixins.flex(row);
+  gap: 20px;
+}
+
+.nav-button {
+  border: 1px solid rgba($color-default, 0.5);
+  transition: opacity 0.3s ease;
+
+  &:disabled {
+    cursor: default;
+    opacity: 0.5;
+  }
+
+  &[data-dir="prev"] &_content {
+    transform: rotate(180deg);
+  }
+
+  &_content {
+    width: 10px;
+    color: $color-default;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-buttons {
+    gap: 8px;
+  }
+  .nav-button_content {
+    width: 5px;
+  }
+}

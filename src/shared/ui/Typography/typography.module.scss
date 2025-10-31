@@ -1,0 +1,47 @@
+@use "@styles/variables" as *;
+@use "@styles/mixins";
+
+.heading {
+  @include mixins.font(var(--font-header), var(--height-sm), $weight-bold);
+}
+
+.text_sm {
+  @include mixins.font(var(--font-sm), var(--height-xs));
+}
+
+.text_base {
+  @include mixins.font(var(--font-base));
+}
+
+.text_lg {
+  @include mixins.font(var(--font-lg), var(--height-sm));
+}
+
+.highlight {
+  @include mixins.font(var(--font-highlight), var(--height-highlight), $weight-bold);
+  letter-spacing: $spacing-highlight;
+}
+
+.font-primary {
+  font-family: $font-primary;
+}
+
+.font-secondary {
+  font-family: $font-secondary;
+}
+
+.color-default {
+  color: $color-default;
+}
+
+.color-secondary {
+  color: $color-secondary;
+}
+
+.highlight-dark {
+  color: $highlight-dark;
+}
+
+.highlight-light {
+  color: $highlight-light;
+}

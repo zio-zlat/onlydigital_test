@@ -1,0 +1,71 @@
+$font-primary: "PTSans", sans-serif;
+$font-secondary: "BebasNeue", sans-serif;
+
+$color-default: #42567a;
+$color-secondary: #3877ee;
+$highlight-dark: #5d5fef;
+$highlight-light: #ef5da8;
+
+$weight-regular: 400;
+$weight-bold: 700;
+
+$spacing-highlight: -0.02em;
+
+:root {
+  --font-base: 20px;
+  --font-sm: 14px;
+  --font-lg: 25px;
+  --font-header: 56px;
+  --font-highlight: 200px;
+
+  --height-xs: 1;
+  --height-sm: 1.2;
+  --height-base: 1.5;
+  --height-highlight: 0.8;
+
+  --padding_side-main: 80px;
+  --padding_top-section: 170px;
+  --padding_side-section: 80px;
+  --padding_bottom-section: 104px;
+
+  @media (max-width: 1280px) {
+    --font-highlight: 150px;
+  }
+
+  @media (max-width: 1024px) {
+    --font-header: 40px;
+    --font-highlight: 96px;
+
+    --padding_top-section: 95px;
+    --padding_side-section: 60px;
+    --padding_bottom-section: 52px;
+  }
+
+  @media (max-width: 768px) {
+    --font-base: 18px;
+    --font-lg: 20px;
+
+    --padding_side-main: 40px;
+    --padding_top-section: 59px;
+    --padding_side-section: 0;
+    --padding_bottom-section: 13px;
+  }
+
+  @media (max-width: 640px) {
+    --font-header: 28px;
+    --font-highlight: 76px;
+
+    --height-highlight: 1;
+  }
+
+  @media (max-width: 480px) {
+    --font-base: 14px;
+    --font-lg: 16px;
+    --font-header: 20px;
+    --font-highlight: 56px;
+
+    --height-base: 1.45;
+
+    --padding_side-main: 20px;
+  }
+}

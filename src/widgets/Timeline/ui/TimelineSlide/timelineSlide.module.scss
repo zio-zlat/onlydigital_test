@@ -1,0 +1,12 @@
+@use "@styles/mixins";
+
+.slide-wrapper {
+  @include mixins.flex;
+  gap: 20px;
+}
+
+.divider {
+  height: 1px;
+  width: 100%;
+  background-color: #C7CDD9;
+}

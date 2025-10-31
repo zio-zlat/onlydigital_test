@@ -1,0 +1,66 @@
+@use "@styles/variables" as *;
+@use "@styles/mixins";
+
+.timeline-wrapper {
+  @include mixins.flex;
+  justify-content: space-between;
+  gap: 137px;
+  height: 100%;
+}
+
+.timeline_track {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    height: 1px;
+    right: (calc(var(--padding_side-section) * -1));
+    left: (calc(var(--padding_side-section) * -1));
+    opacity: 20%;
+    background-color: $color-default;
+  }
+
+  &_period {
+    user-select: none;
+  }
+}
+
+.event {
+  @include mixins.flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+@media (max-width: 1024px) {
+  .timeline-wrapper {
+    gap: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .timeline-wrapper {
+    gap: 10px;
+  }
+
+  .event {
+    flex-direction: column-reverse;
+    gap: 50px;
+    flex-grow: 0;
+  }
+
+  .timeline_navBar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    &_pagination {
+      align-self: center;
+      justify-self: center;
+    }
+  }
+}

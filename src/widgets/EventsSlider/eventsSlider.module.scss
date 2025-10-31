@@ -1,0 +1,66 @@
+@use "@styles/mixins";
+@use "@styles/variables" as *;
+
+.slider-wrapper {
+  position: relative;
+
+  //Переопределил стандартное свойство swiper, так как есть баг,
+  //при котором между некоторыми слайдерами не будет происходить свайп мышкой
+  :global(.swiper-wrapper) {
+    width: fit-content;
+  }
+}
+
+.slide {
+  width: 320px !important; //Тут !important обязателен, чтобы указать размер слайда
+
+  &_content {
+    @include mixins.flex;
+    gap: 15px;
+    user-select: none;
+  }
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0px 0px 15px 5px rgba($color-secondary, 0.2);
+
+  &:disabled {
+    display: none;
+  }
+
+  &[data-dir="prev"] {
+    left: (
+      calc(
+        var(--padding_side-section) * -1 +
+          calc((var(--padding_side-section) / 4))
+      )
+    );
+  }
+
+  &[data-dir="prev"] &_content {
+    transform: rotate(180deg);
+  }
+
+  &[data-dir="next"] {
+    right: (
+      calc(
+        var(--padding_side-section) * -1 +
+          calc((var(--padding_side-section) / 4))
+      )
+    );
+  }
+
+  &_content {
+    width: 8px;
+    color: $color-secondary;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide {
+    width: 166px !important;
+  }
+}

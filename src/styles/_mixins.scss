@@ -1,0 +1,12 @@
+@use "variables" as *;
+
+@mixin font($size, $height: var(--height-base), $weight: $weight-regular) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $height;
+}
+
+@mixin flex($direction: column) {
+  display: flex;
+  flex-direction: $direction;
+}
